@@ -9,8 +9,6 @@ struct Pegawai {
     int absen[6];
 };
 
-//Tes 
-
 int main() {
 
     int jumlahPegawai;
