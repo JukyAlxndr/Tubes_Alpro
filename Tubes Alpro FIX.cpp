@@ -138,7 +138,7 @@ void tampilDetail(Pegawai *p) {
 
 // Menampilkan rekap seluruh pegawai
 void tampilRekap(Pegawai data[], int n) {
-    cout << "\n================ REKAP bhappp TUNJANGAN ================\n";
+    cout << "\n================ REKAP TUNJANGAN ================\n";
 
     cout << "Nama\tGrade\tPK\tKategori\t\tP1\t\tP2\t\tP3\t\tPotongan\tTotal\n";
 
