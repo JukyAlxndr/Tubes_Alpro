@@ -1,5 +1,5 @@
-
 #include <iostream>
+#include <ionmaip>
 #include <string>
 using namespace std;
 
@@ -140,19 +140,32 @@ void tampilDetail(Pegawai *p) {
 void tampilRekap(Pegawai data[], int n) {
     cout << "\n================ REKAP TUNJANGAN ================\n";
 
-    cout << "Nama\tGrade\tPK\tKategori\t\tP1\t\tP2\t\tP3\t\tPotongan\tTotal\n";
+   cout << left
+     << setw(12) << "Nama"
+     << setw(8)  << "Grade"
+     << setw(8)  << "PK"
+     << setw(12) << "Kategori"
+     << right
+     << setw(16) << "P1"
+     << setw(16) << "P2"
+     << setw(16) << "P3"
+     << setw(16) << "Potongan"
+     << setw(16) << "Total" << endl;
 
     for (int i = 0; i < n; i++) {
-        cout << data[i].nama << "\t"
-             << data[i].grade << "\t"
-             << data[i].pk << "\t"
-             << data[i].kategori << "\t\t"
-             << formatRupiah(data[i].P1) << "\t"
-             << formatRupiah(data[i].P2) << "\t"
-             << formatRupiah(data[i].P3) << "\t"
-             << formatRupiah(data[i].potongan) << "\t\t"
-             << formatRupiah(data[i].total) << endl;
-    }
+    cout << left
+         << setw(12) << data[i].nama
+         << setw(8)  << data[i].grade
+         << setw(8)  << data[i].pk
+         << setw(12) << data[i].kategori
+         << right
+         << setw(16) << formatRupiah(data[i].P1)
+         << setw(16) << formatRupiah(data[i].P2)
+         << setw(16) << formatRupiah(data[i].P3)
+         << setw(16) << formatRupiah(data[i].potongan)
+         << setw(16) << formatRupiah(data[i].total)
+         << endl;
+}
 }
 
 // Menampilkan statistik unit
