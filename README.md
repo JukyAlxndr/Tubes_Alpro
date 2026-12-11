@@ -10,11 +10,13 @@ Program yang kelompok kami buat adalah Sistem Perhitungan Tunjangan Pegawai PT P
 A. LIBRARY
 
 #include <iostream>
+#include <iomanip>
 #include <string>
 using namespace std;
 
 Penjelasan:
 - iostream untuk input dan output.
+- iomanip untuk manipulasi input dan output dalam kasus ini kami gunakan untuk memperbaiki output dari tabel, agar terlihat lebih rapi.
 - string untuk menyimpan teks.
 - using namespace std supaya tidak perlu menulis std:: terus.
 
